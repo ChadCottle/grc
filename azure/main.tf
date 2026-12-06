@@ -7,3 +7,8 @@ terraform {
         }
     }
 }
+
+# configure the Azure provider features
+provider "azure" {
+    features{}
+}
