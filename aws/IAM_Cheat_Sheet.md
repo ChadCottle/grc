@@ -3,8 +3,8 @@
 aws iam list-users
 
 ## 2. Get User Permissions
-a. List attached managed policies
-aws iam list-attached-user-policies --user-name [user-name]
+a. List attached managed policies  
+`aws iam list-attached-user-policies --user-name [user-name]`
 
 b. List inline policies
 aws iam list-user-policies --user-name [user-name]
