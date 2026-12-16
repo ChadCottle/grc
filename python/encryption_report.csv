@@ -1,0 +1,4 @@
+Bucket,Encrypted
+my-encrypted-grc-bucket,True
+my-unencrypted-log-bucket,False
+another-secure-bucket,True

@@ -1,6 +1,6 @@
 [
   {
-    "Name": "my-encrypted-grc-bucket",
+    "Name": "prod-bucket-111222111",
     "ServerSideEncryptionConfiguration": {
       "Rules": [
         {
@@ -12,7 +12,7 @@
     }
   },
   {
-    "Name": "my-unencrypted-log-bucket"
+    "Name": "prof-logs-bucket-444555444"
   },
   {
     "Name": "another-secure-bucket",
