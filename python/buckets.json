@@ -1,6 +1,6 @@
 [
   {
-    "Name": "prod-bucket-111222111",
+    "Name": "prod-app-bucket-111222111",
     "ServerSideEncryptionConfiguration": {
       "Rules": [
         {
@@ -12,7 +12,7 @@
     }
   },
   {
-    "Name": "prof-logs-bucket-444555444"
+    "Name": "prod-logs-bucket-444555444"
   },
   {
     "Name": "another-secure-bucket",
