@@ -17,6 +17,22 @@
     ]
   },
   {
+    "BucketName": "grc-engingeering-on-aws-testbucket-level2",
+    "EncryptionRules": [
+      {
+        "ApplyServerSideEncryptionByDefault": {
+          "SSEAlgorithm": "AES256"
+        },
+        "BucketKeyEnabled": true,
+        "BlockedEncryptionTypes": {
+          "EncryptionType": [
+            "SSE-C"
+          ]
+        }
+      }
+    ]
+  },
+  {
     "BucketName": "grce2026-prod-data-5931c13a",
     "EncryptionRules": [
       {
