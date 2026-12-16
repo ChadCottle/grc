@@ -16,7 +16,8 @@ def check_encryption(bucket):
     If that key exists (and is non-null), we consider the bucket encrypted.
     Returns True if encrypted, False otherwise.
     """
-    return bucket.get("ServerSideEncryptionConfiguration") is not None
+    # return bucket.get("ServerSideEncryptionConfiguration") is not None
+    return bucket.get("ApplyServerSideEncryptionByDefault") is not None
 
 # Main entry point of the script
 def main():
