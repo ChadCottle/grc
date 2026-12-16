@@ -26,7 +26,7 @@ def main():
     # Open (or create) a CSV file to record encryption status
     with open("encryption_report.csv", "w") as report:
         # Write the header row for the CSV
-        report.write("Bucket,Encrypted\n")
+        report.write("Bucket Name,Encrypted\n")
 
         # Iterate over each bucket configuration
         for b in buckets:
@@ -39,7 +39,7 @@ def main():
             # If the bucket is not encrypted, print a console warning
             # This provides immediate feedback when running the script manually
             if not encrypted:
-                print(f"Warning: {name} is not encrypted")
+                print(f"\r\nWarning: {name} is not encrypted\r\n")
 
 # This conditional ensures that main() only runs when the script is executed directly,
 # and not when imported as a module in another script or test suite.

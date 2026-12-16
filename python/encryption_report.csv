@@ -1,4 +1,4 @@
-Bucket,Encrypted
+Bucket Name,Encrypted
 prod-app-bucket-111222111,True
 prod-logs-bucket-444555444,False
 another-secure-bucket,True
