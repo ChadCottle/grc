@@ -30,11 +30,11 @@ def main():
 
         # Iterate over each bucket configuration
         for b in buckets:
-            name      = b["Name"]                # Bucket name
+            name      = b["BucketName"]                # Bucket name
             encrypted = check_encryption(b)      # Boolean result of our check
 
             # Write a line in the CSV: bucket name and True/False
-            report.write(f"{name},{encrypted}\n")
+            report.write(f"{Name},{encrypted}\n")
 
             # If the bucket is not encrypted, print a console warning
             # This provides immediate feedback when running the script manually

@@ -1,0 +1,51 @@
+[
+  {
+    "BucketName": "acme-health-intake-uploads-f3ffbf7d",
+    "EncryptionRules": [
+      {
+        "ApplyServerSideEncryptionByDefault": {
+          "SSEAlgorithm": "aws:kms",
+          "KMSMasterKeyID": "arn:aws:kms:us-east-1:434324908788:key/5c6ccf7a-fe61-4940-a1b0-7d967749f688"
+        },
+        "BucketKeyEnabled": true,
+        "BlockedEncryptionTypes": {
+          "EncryptionType": [
+            "SSE-C"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "BucketName": "grce2026-prod-data-5931c13a",
+    "EncryptionRules": [
+      {
+        "ApplyServerSideEncryptionByDefault": {
+          "SSEAlgorithm": "AES256"
+        },
+        "BucketKeyEnabled": false,
+        "BlockedEncryptionTypes": {
+          "EncryptionType": [
+            "SSE-C"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "BucketName": "grce2026-prod-logs-5931c13a",
+    "EncryptionRules": [
+      {
+        "ApplyServerSideEncryptionByDefault": {
+          "SSEAlgorithm": "AES256"
+        },
+        "BucketKeyEnabled": false,
+        "BlockedEncryptionTypes": {
+          "EncryptionType": [
+            "SSE-C"
+          ]
+        }
+      }
+    ]
+  }
+]
