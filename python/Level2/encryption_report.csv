@@ -1,5 +1,5 @@
 Bucket Name,Encrypted
-acme-health-intake-uploads-f3ffbf7d,False
-grc-engingeering-on-aws-testbucket-level2,False
-grce2026-prod-data-5931c13a,False
-grce2026-prod-logs-5931c13a,False
+acme-health-intake-uploads-f3ffbf7d,True
+grc-engingeering-on-aws-testbucket-level2,True
+grce2026-prod-data-5931c13a,True
+grce2026-prod-logs-5931c13a,True

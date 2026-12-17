@@ -10,6 +10,7 @@ def load_buckets(path):
         return json.load(f)
 
 # Function to check whether a bucket has server-side encryption enabled
+'''
 def check_encryption(bucket):
     """
     Examines the bucket dictionary for the 'ServerSideEncryptionConfiguration' key.
@@ -17,7 +18,20 @@ def check_encryption(bucket):
     Returns True if encrypted, False otherwise.
     """
     # return bucket.get("ServerSideEncryptionConfiguration") is not None
-    return bucket.get("ApplyServerSideEncryptionByDefault") is not None
+    return bucket.get("ApplyServerSideEncryptionByDefault") is not None 
+'''
+
+def check_encryption(bucket):
+    """
+    Returns True if at least one rule in EncryptionRules configures
+    ApplyServerSideEncryptionByDefault with an SSEAlgorithm.
+    """
+    rules = bucket.get("EncryptionRules") or []
+    for rule in rules:
+        default_sse = rule.get("ApplyServerSideEncryptionByDefault") or {}
+        if default_sse.get("SSEAlgorithm"):
+            return True
+    return False
 
 # Main entry point of the script
 def main():
