@@ -1,6 +1,7 @@
 # Python for GRC  
 
-Level 1 examples based on some examples from **GRC Engieering for AWS** by AJ Yawn  
+Level 1 examples based on examples from **GRC Engieering for AWS** by AJ Yawn  
+Level 2 takes these PoCs and wires them to real AWS activity  
 
 ### Level 1, Unwired: compliant_s3.py  
 This takes a json (buckets.json) file as input and checks for evide the existence of encryption on the bucket e.g. AES256.  
