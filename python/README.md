@@ -17,6 +17,9 @@ Take the first example and create our own buckets.json file from a live AWS envi
 
 Assumptions: you have ran `aws configure` for the account you are going to query.  
 
+Verify "whoami" the AWS CLI way. You do not need --profile if using default profile:  
+`aws sts get-caller-identity --profile {profile name}`  
+
 Create getbuckets.sh  
 `$chmod +x getbuckets.sh`  
 `./getbuckets.sh`  
