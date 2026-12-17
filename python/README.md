@@ -21,6 +21,7 @@ Verify "whoami" the AWS CLI way. You do not need --profile if using default prof
 `aws sts get-caller-identity --profile {profile name}`  
 
 Create getbuckets.sh  
+`$vi getbuckets.sh`  
 `$chmod +x getbuckets.sh`  
 `./getbuckets.sh`  
 
