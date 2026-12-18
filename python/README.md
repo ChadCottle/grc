@@ -43,7 +43,7 @@ When you open it with Excel, etc. you shoud now see something like the following
 
 
 **...COMPLETE...**  
-From Tired --> Wired  
+From Unwired --> Wired  
 
 
 
