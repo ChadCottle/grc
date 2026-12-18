@@ -17,7 +17,7 @@ Take the first example and create our own buckets.json file from a live AWS envi
 
 Assumptions: you have ran `aws configure` for the account you are going to query.  
 
-Verify "whoami" the AWS CLI way. You do not need --profile if the using default profile:  
+Verify "whoami" the AWS CLI way. You do not need --profile if using the default profile:  
 `aws sts get-caller-identity --profile {profile name}`  
 
 Create getbuckets.sh  
@@ -36,11 +36,14 @@ When you open it with Excel, etc. you shoud now see something like the following
 
 | Bucket Name   | Encrypted | Algorithm | BucketKeyEnabled |  
 | -------- | ------- | ------- | ------- |  
-| myBucke56789  | Ture    |  |  
-| myBucket1234 | True   |  |  |  
-| devBucket2288    | True    |   |  |  
-| prodBucket1337 | True |  |  |  
+| myBucke56789  | Ture    | aws:kms |  TRUE |  
+| myBucket1234 | True   | AES256 |  TRUE |  
+| devBucket2288    | True    | AES256  |FALSE |  
+| prodBucket1337 | True |  AES256 | FALSE  |  
 
+
+**...COMPLETE...**  
+From Tired --> Wired  
 
 
 
