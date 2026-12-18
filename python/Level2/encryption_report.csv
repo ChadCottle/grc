@@ -1,5 +1,5 @@
-Bucket Name,Encrypted
-acme-health-intake-uploads-f3ffbf7d,True
-grc-engingeering-on-aws-testbucket-level2,True
-grce2026-prod-data-5931c13a,True
-grce2026-prod-logs-5931c13a,True
+Bucket Name,Encrypted,Algorithm,BucketKeyEnabled
+mybucket-f3ffbf7d,True,aws:kms,True
+grc-engingeering-on-aws-testbucket-level2,True,AES256,True
+devBucket222a,True,AES256,False
+prodBucket1337,True,AES256,False
