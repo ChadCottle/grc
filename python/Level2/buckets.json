@@ -1,6 +1,6 @@
 [
   {
-    "BucketName": "acme-health-intake-uploads-f3ffbf7d",
+    "BucketName": "acme-health-1234",
     "EncryptionRules": [
       {
         "ApplyServerSideEncryptionByDefault": {
@@ -33,7 +33,7 @@
     ]
   },
   {
-    "BucketName": "grce2026-prod-data-5931c13a",
+    "BucketName": "grce-prod-data-123",
     "EncryptionRules": [
       {
         "ApplyServerSideEncryptionByDefault": {
@@ -49,7 +49,7 @@
     ]
   },
   {
-    "BucketName": "grce2026-prod-logs-5931c13a",
+    "BucketName": "grce-prod-logs-456",
     "EncryptionRules": [
       {
         "ApplyServerSideEncryptionByDefault": {
