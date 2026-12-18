@@ -21,9 +21,9 @@ Verify "whoami" the AWS CLI way. You do not need --profile if using the default 
 `aws sts get-caller-identity --profile {profile name}`  
 
 Create getbuckets.sh  
-`$vi getbuckets.sh`  
-`$chmod +x getbuckets.sh`  
-`./getbuckets.sh`  
+`$ vi getbuckets.sh`  
+`$ chmod +x getbuckets.sh`  
+`$ ./getbuckets.sh`  
 
 You should see the following:  
 Saved s3 bucket report to buckets.json  
