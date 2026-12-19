@@ -35,7 +35,7 @@ This produces the file **encryption_reprt.csv**
 When you open it with Excel, etc. you shoud now see something like the following...which is a more detailed view that reflects your s3 encryption statuses:  
 
 | Bucket Name   | Encrypted | Algorithm | BucketKeyEnabled |  
-| -------- | ------- | ------- | ------- |  
+| :--------: | :-------: | :-------: | :-------: |  
 | myBucke56789  | Ture    | aws:kms |  TRUE |  
 | myBucket1234 | True   | AES256 |  TRUE |  
 | devBucket2288    | True    | AES256  |FALSE |  
