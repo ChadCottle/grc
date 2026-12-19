@@ -36,7 +36,7 @@ When you open it with Excel, etc. you shoud now see something like the following
 
 | Bucket Name   | Encrypted | Algorithm | BucketKeyEnabled |  
 | :--------: | :-------: | :-------: | :-------: |  
-| myBucke56789  | Ture    | aws:kms |  TRUE |  
+| myBucke56789  | True    | aws:kms |  TRUE |  
 | myBucket1234 | True   | AES256 |  TRUE |  
 | devBucket2288    | True    | AES256  |FALSE |  
 | prodBucket1337 | True |  AES256 | FALSE  |  
